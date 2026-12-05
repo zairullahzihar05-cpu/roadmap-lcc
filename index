@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roadmap LCC Empat Pilar MPR RI 2027</title>
+<style>
+:root{--navy:#102746;--blue:#1d4f91;--gold:#e6b84a;--ink:#18283d;--muted:#64748b;--paper:#f4f7fb;--line:#dce5f0;--white:#fff;--green:#16836b}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+header{background:linear-gradient(120deg,#0c2039,#174d83 72%,#24679a);color:white;padding:48px max(22px,calc((100% - 1120px)/2)) 42px;position:relative;overflow:hidden}
+header:after{content:"1945";position:absolute;right:4%;top:-35px;font-size:180px;font-weight:900;color:#ffffff0c}
+.kicker{letter-spacing:.16em;text-transform:uppercase;font-size:11px;font-weight:800;color:#f4d27e}
+h1{font-size:clamp(30px,5vw,52px);line-height:1.08;max-width:760px;margin:12px 0}
+header p{max-width:720px;color:#dce9f8;margin:14px 0 0}.wrap{max-width:1120px;margin:auto;padding:28px 20px 60px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:-20px;position:relative}
+.stat,.panel,.phase,.subject,.week,.source{background:white;border:1px solid var(--line);border-radius:15px;box-shadow:0 5px 18px #10274608}
+.stat{padding:17px}.stat b{display:block;font-size:22px;color:var(--blue)}.stat span{font-size:12px;color:var(--muted)}
+section{margin-top:34px}.sectionhead{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:14px}h2{font-size:23px;margin:0;color:var(--navy)}.sub{color:var(--muted);font-size:13px;margin:3px 0 0}
+.progressbox{padding:18px 20px}.progressline{height:9px;background:#e8eef6;border-radius:30px;overflow:hidden;margin:10px 0}.bar{height:100%;width:0;background:linear-gradient(90deg,#1d4f91,#28a181);transition:.25s}
+.progressmeta{display:flex;justify-content:space-between;color:var(--muted);font-size:12px}
+.phases{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.phase{padding:19px}.phase .tag{font-size:11px;color:#946d13;font-weight:800;letter-spacing:.08em}.phase h3{margin:5px 0 4px;color:var(--navy);font-size:18px}.phase p{margin:4px 0 10px;color:var(--muted);font-size:13px}
+ul{padding-left:19px;margin:8px 0}li{margin:4px 0}.phase small{color:var(--blue);font-weight:700}
+.subjects{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.subject{padding:18px}.subject h3{margin:0 0 7px;color:var(--blue)}.subject p{margin:0;color:var(--muted);font-size:13px}.subject ul{font-size:13px}
+.timeline{display:grid;gap:12px}.week{padding:16px 18px;display:grid;grid-template-columns:130px 1fr;gap:16px}.week b{color:var(--blue)}.week p{margin:2px 0;color:var(--muted);font-size:13px}
+.checklist{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.task{background:white;border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;gap:10px;align-items:flex-start;font-size:13px}.task input{margin-top:4px;accent-color:var(--green);width:16px;height:16px}
+.callout{background:#edf4fb;border-left:4px solid var(--gold);padding:15px 18px;border-radius:10px;color:#30445d;font-size:13px}
+.sources{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.source{padding:15px}.source b{display:block;color:var(--navy);margin-bottom:4px}.source a{color:var(--blue);font-weight:700;font-size:13px;text-decoration:none}.source a:hover{text-decoration:underline}.source p{font-size:12px;color:var(--muted);margin:4px 0}
+footer{border-top:1px solid var(--line);margin-top:36px;padding-top:18px;color:var(--muted);font-size:12px}
+button{border:0;border-radius:9px;background:var(--blue);color:white;padding:9px 13px;font-weight:700;cursor:pointer}button.secondary{background:#e9eff7;color:var(--navy)}
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}.phases,.subjects,.checklist,.sources{grid-template-columns:1fr}.week{grid-template-columns:1fr;gap:4px}.sectionhead{align-items:start;flex-direction:column}header{padding-top:36px}}
+@media print{body{background:white}.wrap{padding:10px}.stat,.panel,.phase,.subject,.week,.source{box-shadow:none;break-inside:avoid}button{display:none}}
+</style>
+</head>
+<body>
+<header>
+ <div class="kicker">Peta belajar kompetitif • 2027</div>
+ <h1>Roadmap LCC<br>Empat Pilar MPR RI</h1>
+ <p>Rencana persiapan bertahap dari penguatan konsep, penguasaan konstitusi, latihan ingatan, hingga simulasi kompetisi. Disusun dengan rujukan utama publikasi resmi MPR RI.</p>
+</header>
+<main class="wrap">
+ <div class="stats">
+  <div class="stat"><b>8 bulan</b><span>Rencana Desember 2026–Juli 2027</span></div>
+  <div class="stat"><b>5 bidang</b><span>Empat Pilar + wawasan kebangsaan</span></div>
+  <div class="stat"><b>6 hari</b><span>Belajar terarah setiap pekan</span></div>
+  <div class="stat"><b>3 tahap</b><span>Materi → kecepatan → kompetisi</span></div>
+ </div>
+ <section class="panel progressbox">
+  <div class="sectionhead"><div><h2>Pelacak progres belajar</h2><p class="sub">Centang materi yang sudah benar-benar dikuasai, bukan sekadar pernah dibaca.</p></div><button class="secondary" onclick="resetChecks()">Reset progres</button></div>
+  <div class="progressmeta"><span id="count">0 dari 20 target selesai</span><b id="pct">0%</b></div><div class="progressline"><div class="bar" id="bar"></div></div>
+ </section>
+ <section>
+  <div class="sectionhead"><div><h2>Roadmap 8 bulan</h2><p class="sub">Jika tanggal lomba diumumkan lebih awal, padatkan tahap akhir tanpa melewati penguasaan dasar.</p></div></div>
+  <div class="phases">
+   <article class="phase"><div class="tag">FASE 01 • DESEMBER 2026</div><h3>Orientasi & fondasi kebangsaan</h3><p>Bangun peta besar: apa, mengapa, dan bagaimana Empat Pilar saling berkaitan.</p><ul><li>Kenali kedudukan Pancasila, UUD NRI 1945, NKRI, dan Bhinneka Tunggal Ika.</li><li>Pelajari sejarah perumusan Pancasila dan Pembukaan UUD 1945.</li><li>Buat glosarium istilah ketatanegaraan.</li><li>Latihan: 15–20 soal konsep per hari.</li></ul><small>Target: bisa menjelaskan tiap pilar dengan kata sendiri.</small></article>
+   <article class="phase"><div class="tag">FASE 02 • JANUARI 2027</div><h3>Pancasila secara mendalam</h3><p>Bergerak dari hafalan sila ke pemahaman nilai, sejarah, dan penerapan.</p><ul><li>Sejarah lahirnya Pancasila, sidang BPUPKI/PPKI, Piagam Jakarta, rumusan final.</li><li>Kedudukan dan fungsi Pancasila sebagai dasar negara dan ideologi negara.</li><li>Makna tiap sila, nilai dasar–instrumental– praksis, aktualisasi.</li><li>Hubungkan nilai Pancasila dengan kasus sosial dan kebijakan publik.</li></ul><small>Target: tepat menjawab konsep, tokoh, tanggal, dan contoh penerapan.</small></article>
+   <article class="phase"><div class="tag">FASE 03 • FEBRUARI–MARET 2027</div><h3>UUD NRI Tahun 1945</h3><p>Prioritaskan struktur konstitusi, isi pasal, lembaga negara, dan perubahan.</p><ul><li>Pembukaan: alinea, pokok pikiran, tujuan negara, dasar negara.</li><li>Batang tubuh: bab, pasal, ayat, aturan peralihan dan tambahan.</li><li>Empat tahap perubahan UUD 1945 (1999–2002) dan kesepakatan dasar.</li><li>Kekuasaan negara, MPR, DPR, DPD, Presiden, MA, MK, KY, BPK.</li><li>HAM, warga negara, pendidikan, agama, ekonomi, pertahanan-keamanan.</li></ul><small>Target: mampu menyebut pasal/ayat relevan tanpa tertukar.</small></article>
+   <article class="phase"><div class="tag">FASE 04 • APRIL 2027</div><h3>Ketetapan MPR RI</h3><p>Pelajari status hukum TAP secara teliti; jangan menghafal daftar tanpa konteks.</p><ul><li>Pengertian, fungsi, dan kedudukan Ketetapan MPR dalam sejarah ketatanegaraan.</li><li>TAP MPR No. I/MPR/2003: peninjauan materi dan status hukum TAP MPRS/MPR 1960–2002.</li><li>Kelompok TAP: dicabut/tidak berlaku, tetap berlaku, berlaku sampai terbentuk UU, dan ketentuan lainnya sesuai naskah resmi.</li><li>Kenali TAP penting: etika kehidupan berbangsa, persatuan nasional, KKN, pembaruan agraria.</li></ul><small>Target: bisa mengidentifikasi nomor, pokok materi, dan status TAP berdasarkan naskah.</small></article>
+   <article class="phase"><div class="tag">FASE 05 • MEI 2027</div><h3>NKRI & Bhinneka Tunggal Ika</h3><p>Satukan konsep negara, wilayah, kedaulatan, persatuan, dan kemajemukan.</p><ul><li>Bentuk negara kesatuan, kedaulatan rakyat, negara hukum, dan prinsip demokrasi.</li><li>Wawasan Nusantara, geopolitik Indonesia, wilayah dan karakter kepulauan.</li><li>Otonomi daerah, desentralisasi, hubungan pusat-daerah.</li><li>Sejarah, makna, sumber, dan aktualisasi Bhinneka Tunggal Ika.</li><li>Integrasi nasional, toleransi, konflik sosial, dan persatuan dalam keberagaman.</li></ul><small>Target: mampu menganalisis kasus kebangsaan secara berimbang.</small></article>
+   <article class="phase"><div class="tag">FASE 06 • JUNI 2027</div><h3>Wawasan kebangsaan & integrasi</h3><p>Perluas cakupan tanpa meninggalkan sumber inti MPR.</p><ul><li>Sejarah perjuangan, kebangkitan nasional, Sumpah Pemuda, Proklamasi.</li><li>Identitas nasional, tujuan nasional, nasionalisme, patriotisme.</li><li>Ketahanan nasional, bela negara, ancaman terhadap persatuan.</li><li>Nilai konstitusi dalam isu aktual: demokrasi, hukum, HAM, antikorupsi.</li><li>Latihan soal lintas-topik dan studi kasus.</li></ul><small>Target: mampu menghubungkan kelima bidang dalam satu jawaban.</small></article>
+   <article class="phase"><div class="tag">FASE 07 • JULI 2027</div><h3>Kecepatan, akurasi & simulasi</h3><p>Ubah pengetahuan menjadi performa tim di bawah batas waktu.</p><ul><li>Drill nomor pasal, ayat, tanggal, tokoh, istilah, dan nomor TAP.</li><li>Latihan format wajib, lemparan, rebutan, dan analisis sesuai juknis lomba.</li><li>Simulasi penuh minimal 2 kali per pekan.</li><li>Evaluasi kesalahan: salah konsep, lupa fakta, terburu-buru, atau miskomunikasi.</li></ul><small>Target: stabil, cepat, dan disiplin strategi tim.</small></article>
+   <article class="phase"><div class="tag">FASE 08 • MENJELANG LOMBA 2027</div><h3>Pemantapan & kesiapan final</h3><p>Sesuaikan durasi fase ini dengan tanggal resmi kompetisi.</p><ul><li>Ulangi bank soal salah dan kartu hafalan prioritas.</li><li>Review perubahan peraturan dan informasi resmi terbaru.</li><li>Jangan menambah terlalu banyak sumber baru.</li><li>Atur tidur, pembagian peran, dan komunikasi tim.</li></ul><small>Target: siap bertanding dengan pikiran jernih.</small></article>
+  </div>
+ </section>
+ <section>
+  <div class="sectionhead"><div><h2>Peta materi inti</h2><p class="sub">Checklist berikut menjadi standar minimum penguasaan per bidang.</p></div></div>
+  <div class="subjects">
+   <article class="subject"><h3>01 · Pancasila</h3><p>Dasar dan ideologi negara</p><ul><li>Sejarah perumusan dan penetapan</li><li>Kedudukan, fungsi, dan sumber nilai</li><li>Makna lima sila dan keterkaitannya</li><li>Nilai dasar, instrumental, praksis</li><li>Implementasi dan tantangan aktual</li></ul></article>
+   <article class="subject"><h3>02 · UUD NRI 1945</h3><p>Konstitusi negara</p><ul><li>Pembukaan dan pokok pikiran</li><li>Sistematika serta isi pasal/ayat</li><li>Sejarah dan empat perubahan</li><li>Lembaga negara dan kewenangannya</li><li>HAM, hak-kewajiban, dan warga negara</li></ul></article>
+   <article class="subject"><h3>03 · Ketetapan MPR RI</h3><p>Produk ketetapan MPR</p><ul><li>Sejarah dan kedudukan TAP</li><li>TAP I/MPR/2003 secara menyeluruh</li><li>Status hukum tiap kelompok TAP</li><li>Nomor, tahun, judul, dan substansi TAP penting</li><li>Relasi TAP dengan sistem hukum nasional</li></ul></article>
+   <article class="subject"><h3>04 · NKRI</h3><p>Bentuk negara</p><ul><li>Makna negara kesatuan</li><li>Kedaulatan dan negara hukum</li><li>Wilayah, Wawasan Nusantara</li><li>Otonomi daerah dan desentralisasi</li><li>Persatuan, integrasi, dan bela negara</li></ul></article>
+   <article class="subject"><h3>05 · Bhinneka Tunggal Ika</h3><p>Semboyan negara</p><ul><li>Asal-usul dan makna semboyan</li><li>Keberagaman suku, agama, budaya, bahasa</li><li>Toleransi dan kesetaraan warga negara</li><li>Persatuan dalam kemajemukan</li><li>Contoh penerapan dan penyelesaian konflik</li></ul></article>
+   <article class="subject"><h3>06 · Wawasan Kebangsaan</h3><p>Pengayaan lintas materi</p><ul><li>Sejarah nasional dan identitas bangsa</li><li>Nasionalisme dan patriotisme</li><li>Tujuan nasional dan cita-cita kemerdekaan</li><li>Ketahanan nasional dan tantangan global</li><li>Isu aktual ditinjau dari konstitusi dan Pancasila</li></ul></article>
+  </div>
+ </section>
+ <section>
+  <div class="sectionhead"><div><h2>Ritme belajar mingguan</h2><p class="sub">Contoh jadwal yang konsisten; sesuaikan dengan sekolah dan pembagian tugas tim.</p></div></div>
+  <div class="timeline">
+   <div class="week"><b>Senin · Konsep</b><div><strong>Belajar materi baru</strong><p>Baca sumber utama 45–60 menit, buat ringkasan satu halaman dan peta konsep.</p></div></div>
+   <div class="week"><b>Selasa · Konstitusi</b><div><strong>Pasal, ayat, tanggal, nomor</strong><p>Telusuri naskah resmi; buat kartu tanya-jawab dan latihan recall tanpa melihat catatan.</p></div></div>
+   <div class="week"><b>Rabu · TAP & fakta</b><div><strong>Ketetapan dan kronologi</strong><p>Susun tabel nomor–tahun–judul–substansi–status; cek kembali dengan dokumen MPR.</p></div></div>
+   <div class="week"><b>Kamis · Analisis</b><div><strong>Soal penerapan / HOTS</strong><p>Bahas 5–10 kasus; jelaskan alasan dan kaitkan dengan prinsip konstitusi.</p></div></div>
+   <div class="week"><b>Jumat · Kecepatan</b><div><strong>Drill cerdas cermat</strong><p>Latihan jawab singkat dengan timer, lalu catat pertanyaan yang salah atau ragu.</p></div></div>
+   <div class="week"><b>Sabtu · Tim</b><div><strong>Simulasi & evaluasi</strong><p>Rotasi peran, latihan komunikasi, simulasi babak, dan evaluasi kesalahan bersama.</p></div></div>
+   <div class="week"><b>Minggu · Pemulihan</b><div><strong>Review ringan / istirahat</strong><p>Ulangi kartu hafalan 15 menit bila perlu, lalu beri waktu untuk pemulihan.</p></div></div>
+  </div>
+ </section>
+ <section>
+  <div class="sectionhead"><div><h2>20 target penguasaan</h2><p class="sub">Centang hanya jika kamu bisa menjelaskan atau menjawab tanpa bantuan catatan.</p></div></div>
+  <div class="checklist" id="tasks">
+  </div>
+ </section>
+ <section>
+  <div class="sectionhead"><div><h2>Strategi latihan kompetisi</h2></div></div>
+  <div class="callout"><b>Prinsip utama:</b> jangan menyamakan cepat dengan asal menjawab. Tim perlu menyepakati siapa yang menguasai bidang tertentu, siapa yang memeriksa detail pasal/TAP, dan bagaimana memberi sinyal jawaban. Setelah juknis LCC 2027 terbit, sesuaikan format dan sistem penilaian dengan aturan resmi tahun tersebut—jangan menganggap format tahun sebelumnya pasti sama.</div>
+ </section>
+ <section>
+  <div class="sectionhead"><div><h2>Perpustakaan sumber resmi MPR RI</h2><p class="sub">Gunakan dokumen sebagai sumber primer. Pastikan edisi dan status hukum tetap diperiksa sebelum lomba.</p></div></div>
+  <div class="sources">
+   <article class="source"><b>Materi Sosialisasi Empat Pilar MPR RI</b><p>Rujukan utama untuk kerangka Pancasila, UUD, NKRI, dan Bhinneka Tunggal Ika.</p><a href="https://www.mpr.go.id/sosialisasi/empat-pilar-mpr-ri" target="_blank" rel="noopener">Buka halaman resmi MPR →</a></article>
+   <article class="source"><b>Bahan Tayang Materi Sosialisasi Empat Pilar</b><p>Materi presentasi untuk penguatan konsep dan pengulangan visual.</p><a href="https://www.mpr.go.id/sosialisasi/bahan-tayang-materi-sosialisasi" target="_blank" rel="noopener">Buka bahan tayang →</a></article>
+   <article class="source"><b>Buku Panduan Pemasyarakatan UUD NRI Tahun 1945</b><p>Untuk memahami sejarah, latar belakang, proses perubahan UUD, serta konteks ketatanegaraan.</p><a href="https://www.mpr.go.id/uploads/sekertariat_jendral/BUKU-PANDUAN-PEMASYARAKATAN_BK._PAND._PEMASYARAKATAN_UUD_NRI_TAHUN_1945_T-001-296.pdf" target="_blank" rel="noopener">Baca PDF panduan →</a></article>
+   <article class="source"><b>UUD NRI Tahun 1945</b><p>Gunakan naskah asli beserta Perubahan Pertama sampai Keempat; hafalkan berdasarkan teks, bukan kutipan sekunder.</p><a href="https://www.mpr.go.id/sosialisasi/uud-nri-tahun-1945" target="_blank" rel="noopener">Cari koleksi UUD di MPR →</a></article>
+   <article class="source"><b>Ketetapan MPR RI</b><p>Prioritas khusus: TAP MPR No. I/MPR/2003 dan naskah ketetapan yang dirujuk di dalamnya.</p><a href="https://mpr.go.id/sosialisasi/tap-mpr-ri" target="_blank" rel="noopener">Buka koleksi TAP MPR →</a></article>
+   <article class="source"><b>Portal utama MPR RI</b><p>Untuk memantau publikasi, berita, risalah, dan informasi resmi terbaru menjelang lomba.</p><a href="https://www.mpr.go.id/" target="_blank" rel="noopener">Kunjungi MPR RI →</a></article>
+  </div>
+ </section>
+ <footer>Disusun sebagai rancangan belajar mandiri LCC Empat Pilar MPR RI 2027. Ini roadmap belajar, bukan kisi-kisi resmi lomba. Materi dan format kompetisi wajib disesuaikan dengan juknis/pengumuman resmi penyelenggara saat diterbitkan.</footer>
+</main>
+<script>
+const items=[
+"Menjelaskan kedudukan dan fungsi Empat Pilar MPR RI",
+"Menguraikan sejarah perumusan Pancasila secara runtut",
+"Menjelaskan makna dan hubungan antarsila Pancasila",
+"Membedakan nilai dasar, instrumental, dan praksis",
+"Mengaitkan Pancasila dengan contoh persoalan aktual",
+"Menguraikan Pembukaan UUD 1945 per alinea",
+"Menguasai sistematika UUD NRI Tahun 1945",
+"Mengenali isi pasal dan ayat penting secara akurat",
+"Menjelaskan empat tahap perubahan UUD 1945",
+"Memetakan lembaga negara dan kewenangannya",
+"Menjelaskan hak asasi, hak dan kewajiban warga negara",
+"Menjelaskan TAP MPR No. I/MPR/2003",
+"Mengelompokkan status hukum TAP sesuai naskah resmi",
+"Mengingat nomor, tahun, judul, dan substansi TAP prioritas",
+"Menjelaskan bentuk negara kesatuan dan kedaulatan",
+"Menguraikan Wawasan Nusantara dan otonomi daerah",
+"Menjelaskan makna dan asal-usul Bhinneka Tunggal Ika",
+"Menganalisis persatuan dalam keberagaman",
+"Menjelaskan nasionalisme, identitas, dan ketahanan nasional",
+"Menyelesaikan simulasi lintas materi secara konsisten"
+];
+const root=document.getElementById('tasks');
+items.forEach((t,i)=>{const lab=document.createElement('label');lab.className='task';lab.innerHTML=`<input type="checkbox" data-i="${i}"><span>${String(i+1).padStart(2,'0')}. ${t}</span>`;root.appendChild(lab)});
+const boxes=[...document.querySelectorAll('#tasks input')];
+function update(){let n=boxes.filter(x=>x.checked).length;document.getElementById('count').textContent=`${n} dari ${items.length} target selesai`;document.getElementById('pct').textContent=Math.round(n/items.length*100)+'%';document.getElementById('bar').style.width=(n/items.length*100)+'%';try{localStorage.setItem('lcc2027-progress',JSON.stringify(boxes.map(x=>x.checked)))}catch(e){}}
+try{const saved=JSON.parse(localStorage.getItem('lcc2027-progress')||'[]');boxes.forEach((x,i)=>x.checked=!!saved[i])}catch(e){}
+boxes.forEach(x=>x.addEventListener('change',update));update();
+function resetChecks(){boxes.forEach(x=>x.checked=false);update()}
+</script>
+</body></html>
